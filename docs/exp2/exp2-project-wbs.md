@@ -37,7 +37,19 @@ The same work appear differently in each view.
 
 ## Product-based WBS
 
-![Product-based WBS](project-wbs.png)
+![Product-based WBS](product-wbs.png)
+
+## Process-based WBS
+
+![Process-based WBS](process-wbs.png)
+
+## Geographic-based WBS
+
+![Geographic-based WBS](geographic.png)
+
+## Role-based WBS
+
+![Role-based WBS](rolebased.png)
 
 ### Basic COCOMO (organic mode)
 
