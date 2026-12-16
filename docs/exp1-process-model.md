@@ -120,7 +120,7 @@ No AI reply is shown to real students before moderation is in place. Iteration 1
 
 ## Repository
 
-**Link:** [repository URL]  
+**Link:** https://github.com/matrixton02/ai-doubt-forum
 **Tag:** docs/exp1-process-model.md
 
 ## AI-use declaration
