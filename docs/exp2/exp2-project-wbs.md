@@ -135,3 +135,68 @@ Why They Differ (Even When Comparing Effort to Effort)
 **Asked:** Descriptions,help with PERT, GanttChart.  
 **Accepted:** Descriptions, PERT,GanttChart (few points)  
 **Corrected:** Re-wrote/choose sepcific descriptions and points to be used.
+
+# Viva Preparation: Experiments 2
+
+### 1. State the 100% rule. Why does it matter?
+ 
+**Short answer:** The child elements of every WBS node must together cover 100% of that node's work, with nothing missing and nothing extra.
+ 
+- It prevents forgotten work, which leads to underestimated cost and time.
+- It prevents duplicated or out-of-scope work, which leads to wasted effort and scope creep.
+- It makes the estimates add up, since the parent's effort is the sum of its children's.
+ 
+### 2. What makes a good work package?
+ 
+- It has a clear deliverable and a measurable acceptance criterion.
+- It has one owner.
+- It is small enough to estimate and track, about 8 to 80 hours.
+- It has few and clear dependencies, and does not overlap with other packages.
+- It sits at the lowest level of the WBS and has an outline number (such as 4.2).
+ 
+### 3. When would a geographic WBS be more useful than a product WBS?
+ 
+**Short answer:** When the work is split across locations and the main management problem is coordinating the teams there.
+ 
+- Distributed or offshore teams in different cities or time zones.
+- Responsibility, cost, local regulations or vendors differ by site.
+- *Example:* a Vellore team on backend and AI and a Chennai team on interface and testing, plus the cloud for deployment.
+- A product WBS is better when the work is organised around system components and the team is in one place.
+ 
+### 4. What are the three modes of COCOMO and how do they differ?
+ 
+| Mode | Project type | a | b | c | d |
+|---|---|---|---|---|---|
+| Organic | Small team, familiar problem, flexible requirements | 2.4 | 1.05 | 2.5 | 0.38 |
+| Semi-detached | Medium size, mixed experience | 3.0 | 1.12 | 2.5 | 0.35 |
+| Embedded | Tight hardware, software or regulatory constraints | 3.6 | 1.20 | 2.5 | 0.32 |
+ 
+- Effort E = a × KLOC^b, duration D = c × E^d, staff = E ÷ D.
+- For the same size, embedded needs the most effort and organic the least.
+- *Our project:* organic mode, since it is a small team building a familiar kind of web application.
+ 
+### 5. Why does PERT weight the most likely value by 4?
+ 
+**Short answer:** The most likely value is the most probable outcome, so it should count most, while the optimistic and pessimistic values still shift the estimate.
+ 
+- Te = (O + 4M + P) ÷ 6. The weights 1, 4 and 1 add up to 6.
+- It approximates the mean of a beta distribution, where the mode is the most likely value and the range is about six standard deviations.
+- If P is much larger than M, the estimate rises above M, which builds in a buffer.
+- *Example:* a risky package such as 4.2 Guard-railing AI outputs has a wide O to P gap, so its Te is pulled above its most likely value.
+ 
+### 6. What is the critical path, and what happens if a task on it slips?
+ 
+**Short answer:** The critical path is the longest chain of dependent tasks, and it sets the shortest possible project duration. If a task on it slips, the whole project finishes late by the same amount.
+ 
+- Critical tasks have zero slack (float). Tasks off the path have some float.
+- A slip on the path moves the finish date unless the team shortens later tasks, adds resources or overlaps tasks.
+- A slip off the path only matters once it uses up the float.
+- *Our project:* give the critical path from your ProjectLibre file, and explain what happens if one of its tasks, such as 4.2, takes longer.
+ 
+### 7. What is the difference between effort and duration?
+ 
+**Short answer:** Effort is how much work there is (person-hours or person-months), while duration is the calendar time from start to finish.
+ 
+- Effort 20 person-months with 4 people does not simply mean 5 months, because of dependencies and communication overhead.
+- Adding people can shorten duration only up to a point (Brooks's law: adding people to a late project can make it later).
+- *Our project:* quote your COCOMO effort and duration, and the PERT total, and say why they differ.

@@ -130,3 +130,94 @@ No AI reply is shown to real students before moderation is in place. Iteration 1
 **Asked:** Descriptions,project characteristic, backlog.  
 **Accepted:** Descriptions, porejct characteristics, backlog (few points)  
 **Corrected:** Re-wrote/choose sepcific descriptions and characteristics to be used.
+
+# Viva Preparation: Experiments 1
+ 
+> Study aid. The viva is individual, so read the answers, understand them and say them in your own words. Examples from the AI-assisted Course Doubt Forum use draft numbers, so replace them with your own results.
+ 
+---
+ 
+## Experiment 1: Process model selection
+ 
+### 1. Why is the waterfall model a poor fit for most web applications today?
+ 
+**Short answer:** Waterfall assumes the requirements are fixed and users see nothing until the end, but web applications change constantly and need early feedback.
+ 
+- Requirements change as users try the product.
+- A mistake in requirements is found only at testing or deployment, when fixing it is most expensive.
+- Web products release often, even daily, and waterfall's single long cycle cannot support that.
+- Going back to an earlier phase is hard and costly in waterfall.
+- *Our project:* students and faculty can only judge answer style and moderation after trying them, so waiting until the end would be risky.
+ 
+### 2. How does the V-Model link each development phase to a test level?
+ 
+**Short answer:** Each design phase on the left of the V has a matching test level on the right, and the test plan for that level is written at the same time as the phase.
+ 
+| Development phase (left side) | Matching test level (right side) |
+|---|---|
+| Requirements analysis | Acceptance testing |
+| System design | System testing |
+| Architecture (high-level) design | Integration testing |
+| Module (low-level) design | Unit testing |
+| Coding | (bottom of the V) |
+ 
+- The left side is **verification** ("are we building it right?") and the right side is **validation** ("are we building the right thing?").
+- This gives traceability, which is why it suits safety-critical and regulated systems.
+ 
+### 3. What is the difference between incremental and iterative development?
+ 
+**Short answer:** Incremental adds new parts of the system in each cycle; iterative repeats cycles to rework and improve parts that already exist.
+ 
+- **Incremental:** the system grows in pieces, and each increment delivers new functionality. *Example:* chat first, then the review queue, then file upload.
+- **Iterative:** each cycle revisits the same functionality and improves it based on feedback. *Example:* repeatedly tuning retrieval quality.
+- Most real projects, including Scrum, do both at once.
+ 
+### 4. Why is risk analysis central to the spiral model?
+ 
+**Short answer:** Each loop starts by identifying the biggest risks and decides what to do next to reduce them before investing more, so risk drives the whole process.
+ 
+- Each loop has four steps: set objectives, identify and resolve risks, develop and test, plan the next loop.
+- Risky parts are tackled early with prototypes or simulations, which avoids expensive failures later.
+- It works for large, high-risk projects, but needs risk-analysis skills and is heavy for small teams.
+ 
+### 5. When should a prototype be thrown away rather than evolved?
+ 
+**Short answer:** When it was built quickly only to learn something, and its code and structure would hold the final system back.
+ 
+Throw it away when:
+- it was built only to clarify requirements or the UI;
+- it was built with shortcuts, no tests and poor structure;
+- quality or security cannot easily be added later;
+- rebuilding properly would cost less than cleaning it up;
+- there is a risk that people mistake it for the finished product.
+ 
+Evolve it when the architecture is sound and the code is maintainable.
+*Our project:* the Iteration 0 UI mock-up is thrown away, while the RAG pipeline and moderation logic are evolved.
+ 
+### 6. Name the three Scrum roles, the five events and the three artefacts.
+ 
+- **Roles:** Product Owner, Scrum Master, Developers.
+- **Events:** the Sprint (which contains the other four), Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective.
+- **Artefacts:** Product Backlog, Sprint Backlog, Increment.
+ 
+Each artefact has a commitment attached: Product Goal, Sprint Goal and Definition of Done.
+ 
+### 7. Which XP practices support quality, and how?
+ 
+| Practice | How it supports quality |
+|---|---|
+| Test-driven development (test first) | Every feature has an automated test, so defects are caught early |
+| Pair programming | Code is reviewed as it is written |
+| Continuous integration | Code is merged and tested often, so integration problems appear quickly |
+| Refactoring | Keeps the design clean as the code grows |
+| Small releases | Quick user feedback on small changes |
+| Simple design | Less code means fewer places for bugs |
+| Coding standards, collective ownership | Anyone can read and fix any code |
+ 
+### 8. Can a team combine two process models? Give an example.
+ 
+**Short answer:** Yes. Real teams usually tailor and mix models, and the lab manual itself suggests Scrum with a prototyping sprint.
+ 
+- *Example from the manual:* Scrum with a prototyping sprint (Sprint 0) to settle the user-interface flow.
+- *Our project:* evolutionary prototyping, borrowing Scrum's short iterations, backlog and review meetings.
+- *Industry:* medical-device and aerospace firms add V-Model-style traceability to agile development to satisfy regulators.
