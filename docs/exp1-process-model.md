@@ -121,11 +121,12 @@ No AI reply is shown to real students before moderation is in place. Iteration 1
 ## Repository
 
 **Link:** https://github.com/matrixton02/ai-doubt-forum
+
 **Tag:** docs/exp1-process-model.md
 
 ## AI-use declaration
 
 **Tool:** Claude (Anthropic).  
-**Asked:**descriptions,project characteristic, backlog.  
+**Asked:** Descriptions,project characteristic, backlog.  
 **Accepted:** Descriptions, porejct characteristics, backlog (few points)  
 **Corrected:** Re-wrote/choose sepcific descriptions and characteristics to be used.
