@@ -108,7 +108,16 @@ $$T_e = \frac{O + 4M + P}{6}, \qquad \sigma = \frac{P - O}{6}$$
 | 8.2 | Database monitoring | 1 | 2 | 4 | 2.2 | 0.5 |
 | | **Total** | | | | **101.0** | |
 
-Total Te = 101 task-days ≈ 5.1 person-months at 20 working days per month, against 19.9 person-months from COCOMO. [Explain the gap here in your own words.]
+Total Te = 101 task-days ≈ 5.1 person-months at 20 working days per month, against 19.9 person-months from COCOMO.
+
+Why They Differ (Even When Comparing Effort to Effort)
+
+| **Factor** | **COCOMO** | **PERT** |
+| :--- | :--- | :--- |
+| **Basis of Estimate** | **Code size (KLOC)** and historical regression formulas. | **Task breakdown** using Optimistic (O), Most Likely (M), and Pessimistic (P) times. |
+| **Granularity** | Macro-level (looks at the whole system at once). | Micro-level (sums up individual tasks/modules). |
+| **Overhead** | Automatically bakes in standard communication, testing, and management overhead. | Only includes overhead if you explicitly added tasks or buffers for it. |
+
 
 ## Gantt Chart
 (I included the XML file since i couldn't get the .pod file)
