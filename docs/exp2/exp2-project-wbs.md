@@ -37,7 +37,7 @@ The same work appear differently in each view.
 
 ## Product-based WBS
 
-![Product-based WBS](product-wbs.png)
+![Product-based WBS](project-wbs.png)
 
 ### Basic COCOMO (organic mode)
 
