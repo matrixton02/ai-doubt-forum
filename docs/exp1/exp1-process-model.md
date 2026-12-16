@@ -107,22 +107,22 @@ No AI reply is shown to real students before moderation is in place. Iteration 1
 
 ## Initial product backlog
 
-1. ask a course doubt in chat so that I can get help quickly.
-2. see the sources of an answer so that I can verify it.
-3. escalate a doubt to a TA when the answer does not help.
-4. rate answers so that the system can be improved.
-5. ask a follow-up about a selected part of an answer.
-6. see held replies so that I can review them.
-7. approve, edit or reject a reply before the student sees it.
-8. upload course material so that answers use it.
-9. set the course scope so that unrelated questions are refused.
-10. see common doubts so that I can address them in class.
+1. As a student, I want to ask a course doubt in chat so that I can get help quickly.
+2. As a student, I want to see the sources of an answer so that I can verify it.
+3. As a student, I want to escalate a doubt to a TA when the answer does not help.
+4. As a student, I want to rate answers so that the system can be improved.
+5. As a student, I want to ask a follow-up about a selected part of an answer.
+6. As a TA, I want to see held replies so that I can review them.
+7. As a TA, I want to approve, edit or reject a reply before the student sees it.
+8. As faculty, I want to upload course material so that answers use it.
+9. As faculty, I want to set the course scope so that unrelated questions are refused.
+10. As faculty, I want to see common doubts so that I can address them in class.
 
 ## Repository
 
 **Link:** https://github.com/matrixton02/ai-doubt-forum
 
-**Tag:** docs/exp1-process-model.md
+**Tag:** docs/exp1/exp1-process-model.md
 
 ## AI-use declaration
 
